@@ -5532,7 +5532,7 @@
 2021,12,3,3,WR,5846,True,False,1.8,WR,DK Metcalf,PIT
 2021,12,3,4,WR,7564,True,False,5.4,WR,Ja'Marr Chase,CIN
 2021,12,3,5,TE,5857,True,False,2.7,TE,Noah Fant,NO
-2021,12,3,6,FLEX,5113,True,False,13.9,WR,Cedrick Wilson,
+2021,12,3,6,FLEX,5113,True,False,13.9,WR,Cedrick Wilson Jr.,DET
 2021,12,3,7,SUPER_FLEX,2711,True,False,12.22,QB,Taylor Heinicke,
 2021,12,3,8,K,5272,True,False,1.0,K,Greg Joseph,
 2021,12,3,9,DEF,BUF,True,False,11.0,DEF,Buffalo Bills,BUF
@@ -22099,3 +22099,204 @@
 2026,13,12,14,BN,6130,False,False,10.2,RB,Devin Singletary,NYG
 2026,13,12,15,BN,8146,False,False,0.0,WR,Garrett Wilson,NYJ
 2026,13,12,16,BN,CHI,False,False,15.0,DEF,Chicago Bears,CHI
+2026,14,1,0,QB,12524,True,False,15.7,QB,Shedeur Sanders,CLE
+2026,14,1,1,RB,8151,True,False,9.0,RB,Kenneth Walker III,KC
+2026,14,1,2,RB,12534,True,False,15.7,RB,Kyle Monangai,CHI
+2026,14,1,3,WR,11620,True,False,8.3,WR,Rome Odunze,CHI
+2026,14,1,4,WR,8144,True,False,24.1,WR,Chris Olave,NO
+2026,14,1,5,FLEX,12533,True,False,13.9,RB,Jacory Croskey-Merritt,WAS
+2026,14,1,6,REC_FLEX,10859,True,False,5.8,TE,Sam LaPorta,DET
+2026,14,1,7,SUPER_FLEX,11562,True,False,30.88,QB,Spencer Rattler,NO
+2026,14,1,8,K,11539,True,False,9.0,K,Jake Bates,DET
+2026,14,1,9,DEF,TB,True,False,12.0,DEF,Tampa Bay Buccaneers,TB
+2026,14,1,10,BN,10236,False,False,7.8,TE,Dalton Kincaid,BUF
+2026,14,1,11,BN,11564,False,False,0.0,QB,Drake Maye,NE
+2026,14,1,12,BN,11648,False,False,0.0,QB,Kedon Slovis,ARI
+2026,14,1,13,BN,12545,False,False,0.0,QB,Tyler Shough,NO
+2026,14,1,14,BN,13337,False,False,0.4,RB,Emmett Johnson,KC
+2026,14,1,15,BN,6790,False,False,0.0,RB,D'Andre Swift,CHI
+2026,14,1,16,BN,9487,False,False,0.0,WR,Parker Washington,JAX
+2026,14,2,0,QB,4984,True,False,35.14,QB,Josh Allen,BUF
+2026,14,2,1,RB,8155,True,False,7.1,RB,Breece Hall,NYJ
+2026,14,2,2,RB,11729,True,False,5.4,RB,Sione Vaki,DET
+2026,14,2,3,WR,4983,True,False,16.5,WR,DJ Moore,BUF
+2026,14,2,4,WR,9500,True,False,2.7,WR,Josh Downs,KC
+2026,14,2,5,FLEX,11579,True,False,0.8,RB,Audric Estime,NO
+2026,14,2,6,REC_FLEX,11604,True,False,8.5,TE,Brock Bowers,LV
+2026,14,2,7,SUPER_FLEX,9758,True,False,13.26,QB,C.J. Stroud,HOU
+2026,14,2,8,K,11786,True,False,9.0,K,Cam Little,JAX
+2026,14,2,9,DEF,CLE,True,False,8.0,DEF,Cleveland Browns,CLE
+2026,14,2,10,BN,12474,False,False,7.0,RB,Woody Marks,HOU
+2026,14,2,11,BN,13276,False,False,3.4,WR,Omar Cooper Jr.,NYJ
+2026,14,2,12,BN,5859,False,False,0.0,WR,A.J. Brown,NE
+2026,14,2,13,BN,6803,False,False,0.0,WR,Brandon Aiyuk,WAS
+2026,14,2,14,BN,7588,False,False,0.0,RB,Javonte Williams,DAL
+2026,14,2,15,BN,9484,False,False,8.7,TE,Tucker Kraft,GB
+2026,14,2,16,BN,PIT,False,False,4.0,DEF,Pittsburgh Steelers,PIT
+2026,14,3,0,QB,11566,True,False,14.66,QB,Jayden Daniels,WAS
+2026,14,3,1,RB,7611,True,False,5.5,RB,Rhamondre Stevenson,NE
+2026,14,3,2,RB,12490,True,False,13.9,RB,Bhayshul Tuten,JAX
+2026,14,3,3,WR,12526,True,False,15.6,WR,Tetairoa McMillan,CAR
+2026,14,3,4,WR,7564,True,False,11.5,WR,Ja'Marr Chase,CIN
+2026,14,3,5,FLEX,13274,True,False,4.1,WR,Germie Bernard,PIT
+2026,14,3,6,REC_FLEX,1466,True,False,23.0,TE,Travis Kelce,KC
+2026,14,3,7,SUPER_FLEX,12522,True,False,21.54,QB,Cam Ward,TEN
+2026,14,3,8,K,3451,True,False,15.0,K,Ka'imi Fairbairn,HOU
+2026,14,3,9,DEF,HOU,True,False,5.0,DEF,Houston Texans,HOU
+2026,14,3,10,BN,11435,False,False,7.2,RB,Emanuel Wilson,SEA
+2026,14,3,11,BN,12495,False,False,0.0,RB,Ollie Gordon II,MIA
+2026,14,3,12,BN,2359,False,False,0.0,RB,Ameer Abdullah,JAX
+2026,14,3,13,BN,4972,False,False,7.84,QB,Mason Rudolph,PIT
+2026,14,3,14,BN,5947,False,False,19.3,WR,Jakobi Meyers,JAX
+2026,14,3,15,BN,9482,False,False,5.7,TE,Michael Mayer,LV
+2026,14,4,0,QB,4046,True,False,13.92,QB,Patrick Mahomes,KC
+2026,14,4,1,RB,13345,True,False,10.4,RB,Jonah Coleman,DEN
+2026,14,4,2,RB,12469,True,False,13.1,RB,Dylan Sampson,CLE
+2026,14,4,3,WR,6801,True,False,6.1,WR,Tee Higgins,CIN
+2026,14,4,4,WR,11635,True,False,15.0,WR,Ladd McConkey,LAC
+2026,14,4,5,FLEX,8148,True,False,28.5,WR,Jameson Williams,DET
+2026,14,4,6,REC_FLEX,4217,True,False,11.0,TE,George Kittle,SF
+2026,14,4,7,SUPER_FLEX,11557,True,False,1.96,QB,Joe Milton,PHI
+2026,14,4,8,K,11792,True,False,6.0,K,Will Reichard,MIN
+2026,14,4,9,DEF,SEA,True,False,18.0,DEF,Seattle Seahawks,SEA
+2026,14,4,10,BN,13349,False,False,0.0,TE,Eli Stowers,PHI
+2026,14,4,11,BN,4892,False,False,28.24,QB,Baker Mayfield,TB
+2026,14,4,12,BN,8130,False,False,0.0,TE,Trey McBride,ARI
+2026,14,4,13,BN,8135,False,False,0.0,WR,Treylon Burks,WAS
+2026,14,4,14,BN,8205,False,False,8.2,RB,Isiah Pacheco,DET
+2026,14,4,15,BN,8228,False,False,7.9,RB,Jaylen Warren,PIT
+2026,14,4,16,BN,9221,False,False,0.0,RB,Jahmyr Gibbs,DET
+2026,14,5,0,QB,6770,True,False,14.68,QB,Joe Burrow,CIN
+2026,14,5,1,RB,5995,True,False,11.4,RB,Justice Hill,BAL
+2026,14,5,2,RB,12489,True,False,11.6,RB,RJ Harvey,DEN
+2026,14,5,3,WR,12501,True,False,23.4,WR,Matthew Golden,GB
+2026,14,5,4,WR,7547,True,False,20.2,WR,Amon-Ra St. Brown,DET
+2026,14,5,5,FLEX,10218,True,False,13.7,WR,Xavier Hutchinson,HOU
+2026,14,5,6,REC_FLEX,3214,True,False,7.3,TE,Hunter Henry,NE
+2026,14,5,7,SUPER_FLEX,11565,True,False,12.14,QB,J.J. McCarthy,NYG
+2026,14,5,8,K,7042,True,False,2.0,K,Tyler Bass,BUF
+2026,14,5,9,DEF,CIN,True,False,15.0,DEF,Cincinnati Bengals,CIN
+2026,14,5,10,BN,11583,False,False,13.9,RB,Jonathon Brooks,CAR
+2026,14,5,11,BN,12512,False,False,0.0,RB,Quinshon Judkins,CLE
+2026,14,5,12,BN,12517,False,False,0.0,TE,Colston Loveland,CHI
+2026,14,5,13,BN,13281,False,False,10.1,WR,Jordyn Tyson,NO
+2026,14,5,14,BN,13346,False,False,2.2,WR,Denzel Boston,CLE
+2026,14,5,15,BN,4017,False,False,0.0,QB,Deshaun Watson,CLE
+2026,14,5,16,BN,4035,False,False,1.0,RB,Alvin Kamara,NO
+2026,14,6,0,QB,3163,True,False,25.84,QB,Jared Goff,DET
+2026,14,6,1,RB,12527,True,False,10.5,RB,Ashton Jeanty,LV
+2026,14,6,2,RB,4034,True,False,12.1,RB,Christian McCaffrey,SF
+2026,14,6,3,WR,8167,True,False,13.8,WR,Christian Watson,GB
+2026,14,6,4,WR,13279,True,False,20.2,WR,Carnell Tate,TEN
+2026,14,6,5,FLEX,2449,True,False,6.8,WR,Stefon Diggs,WAS
+2026,14,6,6,REC_FLEX,9997,True,False,16.8,WR,Zay Flowers,BAL
+2026,14,6,7,SUPER_FLEX,7523,True,False,7.2,QB,Trevor Lawrence,JAX
+2026,14,6,8,K,7839,True,False,16.0,K,Evan McPherson,CIN
+2026,14,6,9,DEF,DEN,True,False,1.0,DEF,Denver Broncos,DEN
+2026,14,6,10,BN,11632,False,False,10.1,WR,Malik Nabers,NYG
+2026,14,6,11,BN,12492,False,False,15.9,WR,Pat Bryant,DEN
+2026,14,6,12,BN,13301,False,False,0.0,WR,Antonio Williams,WAS
+2026,14,6,13,BN,13305,False,False,5.8,RB,Mike Washington Jr.,LV
+2026,14,6,14,BN,4199,False,False,8.2,RB,Aaron Jones Sr.,MIN
+2026,14,6,15,BN,8408,False,False,10.5,RB,Jordan Mason,MIN
+2026,14,6,16,BN,BUF,False,False,-4.0,DEF,Buffalo Bills,BUF
+2026,14,7,0,QB,13269,True,False,10.34,QB,Fernando Mendoza,LV
+2026,14,7,1,RB,5967,True,False,22.3,RB,Tony Pollard,TEN
+2026,14,7,2,RB,7543,True,False,13.4,RB,Travis Etienne Jr.,NO
+2026,14,7,3,WR,11646,True,False,13.0,WR,Jalen Coker,CAR
+2026,14,7,4,WR,2216,True,False,2.3,WR,Mike Evans,SF
+2026,14,7,5,FLEX,5850,True,False,16.6,RB,Josh Jacobs,GB
+2026,14,7,6,REC_FLEX,5844,True,False,9.8,TE,T.J. Hockenson,MIN
+2026,14,7,7,SUPER_FLEX,1373,True,False,13.44,QB,Geno Smith,NYJ
+2026,14,7,8,K,2747,True,False,8.0,K,Jason Myers,SEA
+2026,14,7,9,DEF,PHI,True,False,4.0,DEF,Philadelphia Eagles,PHI
+2026,14,7,10,BN,11576,False,False,7.8,RB,Braelon Allen,NYJ
+2026,14,7,11,BN,13394,False,False,7.4,WR,Josh Cameron,JAX
+2026,14,7,12,BN,3294,False,False,0.0,QB,Dak Prescott,DAL
+2026,14,7,13,BN,4147,False,False,2.6,RB,Samaje Perine,CIN
+2026,14,7,14,BN,6786,False,False,0.0,WR,CeeDee Lamb,DAL
+2026,14,7,15,BN,7021,False,False,3.0,RB,Rico Dowdle,PIT
+2026,14,8,0,QB,8183,True,False,19.48,QB,Brock Purdy,SF
+2026,14,8,1,RB,8138,True,False,25.2,RB,James Cook III,BUF
+2026,14,8,2,RB,4866,True,False,5.6,RB,Saquon Barkley,PHI
+2026,14,8,3,WR,10229,True,False,4.0,WR,Rashee Rice,KC
+2026,14,8,4,WR,13298,True,False,12.4,WR,KC Concepcion Jr.,CLE
+2026,14,8,5,FLEX,12514,True,False,6.4,WR,Emeka Egbuka,TB
+2026,14,8,6,REC_FLEX,8131,True,False,19.6,TE,Isaiah Likely,NYG
+2026,14,8,7,SUPER_FLEX,4943,True,False,29.36,QB,Sam Darnold,SEA
+2026,14,8,8,K,12185,True,False,9.0,K,Spencer Shrader,IND
+2026,14,8,9,DEF,SF,True,False,12.0,DEF,San Francisco 49ers,SF
+2026,14,8,10,BN,11292,False,False,2.82,QB,Tommy DeVito,NE
+2026,14,8,11,BN,11625,False,False,6.6,WR,Adonai Mitchell,NYJ
+2026,14,8,12,BN,13296,False,False,10.9,WR,Caleb Douglas,MIA
+2026,14,8,13,BN,7600,False,False,9.2,TE,Pat Freiermuth,PIT
+2026,14,8,14,BN,8132,False,False,0.0,RB,Tyler Allgeier,ARI
+2026,14,8,15,BN,8161,False,False,0.0,QB,Malik Willis,MIA
+2026,14,8,16,BN,9480,False,False,0.0,TE,Brenton Strange,JAX
+2026,14,9,0,QB,11560,True,False,16.88,QB,Caleb Williams,CHI
+2026,14,9,1,RB,11586,True,False,11.6,RB,Blake Corum,LAR
+2026,14,9,2,RB,3198,True,False,8.6,RB,Derrick Henry,BAL
+2026,14,9,3,WR,9488,True,False,38.6,WR,Jaxon Smith-Njigba,SEA
+2026,14,9,4,WR,8112,True,False,22.6,WR,Drake London,ATL
+2026,14,9,5,FLEX,12518,True,False,6.4,TE,Tyler Warren,IND
+2026,14,9,6,REC_FLEX,8210,True,False,4.2,TE,Chig Okonkwo,WAS
+2026,14,9,7,SUPER_FLEX,11563,True,False,17.16,QB,Bo Nix,DEN
+2026,14,9,8,K,6083,True,False,14.0,K,Matt Gay,LV
+2026,14,9,9,DEF,JAX,True,False,12.0,DEF,Jacksonville Jaguars,JAX
+2026,14,9,10,BN,11533,False,False,0.0,K,Brandon Aubrey,DAL
+2026,14,9,11,BN,11643,False,False,13.2,RB,Jaylen Wright,MIA
+2026,14,9,12,BN,12481,False,False,5.7,RB,Cam Skattebo,NYG
+2026,14,9,13,BN,8134,False,False,16.8,WR,Khalil Shakir,BUF
+2026,14,9,14,BN,8137,False,False,0.0,WR,George Pickens,DAL
+2026,14,9,15,BN,LAR,False,False,1.0,DEF,Los Angeles Rams,LAR
+2026,14,10,0,QB,1166,True,False,4.54,QB,Kirk Cousins,MIN
+2026,14,10,1,RB,6813,True,False,21.5,RB,Jonathan Taylor,IND
+2026,14,10,2,RB,12507,True,False,12.4,RB,Omarion Hampton,LAC
+2026,14,10,3,WR,12519,True,False,13.1,WR,Luther Burden III,CHI
+2026,14,10,4,WR,7569,True,False,11.8,WR,Nico Collins,HOU
+2026,14,10,5,FLEX,7525,True,False,0.0,WR,DeVonta Smith,PHI
+2026,14,10,6,REC_FLEX,7553,True,False,6.8,TE,Kyle Pitts Sr.,ATL
+2026,14,10,7,SUPER_FLEX,9229,True,False,26.5,QB,Anthony Richardson Sr.,IND
+2026,14,10,8,K,6650,True,False,2.0,K,Chase McLaughlin,TB
+2026,14,10,9,DEF,MIN,True,False,11.0,DEF,Minnesota Vikings,MIN
+2026,14,10,10,BN,11637,False,False,2.0,WR,Keon Coleman,BUF
+2026,14,10,11,BN,13414,False,False,12.5,RB,Kaelon Black,SF
+2026,14,10,12,BN,421,False,False,5.04,QB,Matthew Stafford,LAR
+2026,14,10,13,BN,5870,False,False,0.0,QB,Daniel Jones,ATL
+2026,14,10,14,BN,5872,False,False,11.2,WR,Deebo Samuel Sr.,SF
+2026,14,10,15,BN,8126,False,False,0.0,WR,Wan'Dale Robinson,TEN
+2026,14,10,16,BN,8150,False,False,3.5,RB,Kyren Williams,LAR
+2026,14,11,0,QB,6797,True,False,32.58,QB,Justin Herbert,LAC
+2026,14,11,1,RB,9753,True,False,15.9,RB,Zach Charbonnet,SEA
+2026,14,11,2,RB,7594,True,False,38.5,RB,Chuba Hubbard,CAR
+2026,14,11,3,WR,7526,True,False,7.7,WR,Jaylen Waddle,DEN
+2026,14,11,4,WR,5846,True,False,10.6,WR,DK Metcalf,PIT
+2026,14,11,5,FLEX,11628,True,False,6.3,WR,Marvin Harrison Jr.,HOU
+2026,14,11,6,REC_FLEX,9502,True,False,4.5,WR,Tank Dell,HOU
+2026,14,11,7,SUPER_FLEX,9756,True,False,8.0,WR,Jordan Addison,MIN
+2026,14,11,8,K,2020,True,False,13.0,K,Cairo Santos,CHI
+2026,14,11,9,DEF,CAR,True,False,5.0,DEF,Carolina Panthers,CAR
+2026,14,11,10,BN,10213,False,False,17.2,WR,Tre Tucker,LV
+2026,14,11,11,BN,10219,False,False,0.0,RB,Chris Rodriguez Jr.,JAX
+2026,14,11,12,BN,13287,False,False,0.0,RB,Jeremiyah Love,ARI
+2026,14,11,13,BN,2133,False,False,0.0,WR,Davante Adams,LAR
+2026,14,11,14,BN,3257,False,False,21.52,QB,Jacoby Brissett,BAL
+2026,14,11,15,BN,4881,False,False,0.0,QB,Lamar Jackson,BAL
+2026,14,11,16,BN,6806,False,False,10.7,RB,J.K. Dobbins,JAX
+2026,14,12,0,QB,9228,True,False,28.18,QB,Bryce Young,CAR
+2026,14,12,1,RB,9509,True,False,12.9,RB,Bijan Robinson,ATL
+2026,14,12,2,RB,11584,True,False,7.8,RB,Bucky Irving,TB
+2026,14,12,3,WR,8146,True,False,7.1,WR,Garrett Wilson,NYJ
+2026,14,12,4,WR,6794,True,False,11.8,WR,Justin Jefferson,MIN
+2026,14,12,5,FLEX,9224,True,False,19.0,RB,Chase Brown,CIN
+2026,14,12,6,REC_FLEX,12506,True,False,16.5,TE,Harold Fannin Jr.,CLE
+2026,14,12,7,SUPER_FLEX,6804,True,False,29.28,QB,Jordan Love,GB
+2026,14,12,8,K,13968,True,False,9.0,K,Drew Stevens,WAS
+2026,14,12,9,DEF,CHI,True,False,5.0,DEF,Chicago Bears,CHI
+2026,14,12,10,BN,11610,False,False,0.0,WR,Malik Washington,MIA
+2026,14,12,11,BN,11783,False,False,0.0,WR,Ryan Flournoy,DAL
+2026,14,12,12,BN,12718,False,False,7.2,WR,Konata Mumpfield,LAR
+2026,14,12,13,BN,13670,False,False,0.0,WR,Harrison Wallace III,ARI
+2026,14,12,14,BN,1479,False,False,4.4,WR,Keenan Allen,SF
+2026,14,12,15,BN,2505,False,False,0.0,TE,Darren Waller,CAR
+2026,14,12,16,BN,GB,False,False,0.0,DEF,Green Bay Packers,GB
